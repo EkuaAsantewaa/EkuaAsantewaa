@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Ohemaa Anyan👋
 
-<!--
-**EkuaAsantewaa/EkuaAsantewaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance professional with a Master’s in Finance and hands-on experience in financial modeling, risk analytics, and dashboard development.
 
-Here are some ideas to get you started:
+🦴 Tools
+- Excel
+- Power BI
+- SQL
+- R
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Current Projects
+- Financial Dashboard (Power BI)
+- Event Finder App
+
+🎯Interests
+Financial modeling, risk analytics, macroeconomic analysis, development finance, project management.
